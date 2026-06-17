@@ -1,0 +1,19 @@
+<h1>Social App</h1>
+
+<form method="POST" action="/post">
+    <input name="content" placeholder="Write something">
+    <button>Post</button>
+</form>
+
+<hr>
+
+<% posts.forEach(p => { %>
+<div>
+    <p><%= p.content %></p>
+    <p>Likes: <%= p.likes %></p>
+    <a href="/like/<%= p.id %>">Like</a>
+</div>
+<hr>
+<% }) %>
+
+<a href="/profile">View Profiles</a>
